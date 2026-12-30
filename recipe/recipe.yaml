@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.18.0"
+  version: "0.19.0"
 
 recipe:
   name: rdocx-split
@@ -11,7 +11,7 @@ recipe:
 source:
   # One tag per family releases the CLI, the crates and the Python distribution.
   url: https://github.com/tensorbee/rdocx/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 50b00edd2d47c7dc7c2ce9f8fb4668587f90880c8da57e3ff59d7f28e5227837
+  sha256: 1ea307b3ed43254c9fe462c5f766d79650420c48fa3f65e2e542cd1f063acbdc
 
 build:
   number: 0
